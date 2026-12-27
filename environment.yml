@@ -1,0 +1,14 @@
+name: gdal-dash
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - gdal>=3.11,<4
+  - numpy>=2
+  - pip
+  - pip:
+      - dash>=4,<5
+      - plotly>=6,<7
+      - pyarrow>=18,<22
+      - overturemaps>=2.1.2,<3
+      - pytest

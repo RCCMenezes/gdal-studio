@@ -1,0 +1,8 @@
+dash>=4,<5
+plotly>=6,<7
+numpy>=2
+pyarrow>=18,<22
+overturemaps>=2.1.2,<3
+
+# Install GDAL from conda-forge with environment.yml. A plain pip install on
+# Windows usually needs a separately installed, exactly matching GDAL library.
