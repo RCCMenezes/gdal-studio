@@ -1,5 +1,7 @@
 # GDAL Studio
 
+[English summary](#english-summary)
+
 Página local para carregar, ver e processar dados geográficos com o GDAL (Geospatial Data Abstraction Library), sem sair do navegador. Feita em Python com Dash.
 
 ![Pontos de um CSV cruzados com edifícios do OpenStreetMap](docs/screens/01_pontos.png)
@@ -88,3 +90,29 @@ Mapas, edifícios e ruas: © colaboradores do [OpenStreetMap](https://www.openst
 ## Licença
 
 Código sob a licença [MIT](LICENSE). Os dados do OpenStreetMap mantêm a licença ODbL.
+
+## English summary
+
+GDAL Studio is a local web page for opening, viewing and processing geographic data with GDAL (Geospatial Data Abstraction Library), without leaving the browser. It is written in Python with Dash. The interface is in Portuguese.
+
+**What it does**
+
+- Opens georeferenced images (rasters) and vector data, with a map, an attribute table and metadata.
+- Compares points with polygons: points inside and outside the polygons, and polygons without points. Buildings come from OpenStreetMap or, alternatively, Overture Maps.
+- Vectors: convert, filter, reproject and clip by mask.
+- Rasters: convert, reproject, clip, mosaic, calculate between two rasters and combine Sentinel-2 and Landsat bands.
+- Includes a searchable catalogue of GDAL functions.
+
+**How to run (Windows, Python 3.11)**
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-windows-py311.txt
+.\.venv\Scripts\python.exe app.py
+```
+
+Then open http://127.0.0.1:8050.
+
+**Limits:** 100 MB per file. Files are processed on your own computer, but the area covered by vector data is sent to OpenStreetMap's Overpass service and, if needed, to Overture Maps, to fetch buildings and streets.
+
+**Licence:** the code is under the [MIT](LICENSE) licence. OpenStreetMap data remains under the ODbL.
